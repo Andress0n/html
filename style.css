@@ -1,0 +1,100 @@
+    body {
+        background-color: #1d1d1d;
+
+    }
+
+    .logo-container {
+        position: absolute;
+        height: 0px;
+        left: 20px;
+        top: 20px;
+        z-index: 2;
+    }
+    h1 {
+        color: #ffffff;
+        font-size: 48px;
+        text-align: center;
+    }
+    .header {
+        position: relative;
+    }
+    h2 {
+        color: #ffffff;
+        text-align: center;
+    }
+    b {
+        color: #ffffff;
+        font-size: 36px;
+        text-align: center;
+        margin-left: 870px;
+    }
+    h3 {
+        color: #ffffff;
+        text-align: left;
+        margin-left: 65px;
+    }
+
+    .navbar {
+        text-align: center;
+        position: relative;
+
+    }
+    .navbar ul{
+        list-style-type: none;
+        background-color: #1d1d1d;
+        padding: 10px;
+        margin-bottom: 20px;
+        overflow: hidden;
+    }
+    .navbar a{
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+        padding: 15px;
+        display: block;
+
+    }
+    .navbar a:hover {
+        background-color: #9e9e9e;
+    }
+    .navbar li {
+        display: inline-block;
+    }
+
+    div.gallery {
+    padding-top: 100px;    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding-left: 340px;
+}
+
+    div.gallery-item {
+    margin: 5px;
+    border: 1px solid #ccc;
+    width: 600px;
+    border-radius: 16px;
+}
+
+    div.gallery-item:hover {
+    border: 1px solid #777;
+    border-radius: 16px;
+}
+
+    div.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+    div.gallery-item div.desc {
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+
+.kau {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+}
+        
