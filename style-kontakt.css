@@ -20,6 +20,7 @@
         padding: 10px;
         margin-bottom: 20px;
         overflow: hidden;
+        display: inline-block;
     }
     .navbar a{
         color: rgb(255, 255, 255);
@@ -52,4 +53,30 @@
         margin-top: 50px;
         text-align: center;
         
+    }
+    label{
+        font-size: x-large;
+        color: whitesmoke;
+    }
+    .checkboxar {
+        padding-left: 40%;
+        color: white;
+    } 
+    .textbox {
+        color: #cccccc;
+        margin-top: 50px;
+        text-align: center;
+    }
+    .formstorlek {
+        width: 300px;
+        height: 100px;
+        background-color: #1d1d1d;
+        color: #cccccc;
+        resize: none;
+
+    }
+    .radioknapp {
+        color: #cccccc;
+        margin-top: 20px;
+        padding-left: 40%;
     }

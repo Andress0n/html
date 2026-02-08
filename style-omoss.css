@@ -20,6 +20,7 @@
         padding: 10px;
         margin-bottom: 20px;
         overflow: hidden;
+        display: inline-block;
     }
     .navbar a{
         color: rgb(255, 255, 255);
