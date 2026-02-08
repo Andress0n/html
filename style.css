@@ -97,4 +97,8 @@
     right: 20px;
     bottom: 20px;
 }
-        
+.descs {
+    padding-left: 200px;
+    text-align: center;
+    color: white;
+}

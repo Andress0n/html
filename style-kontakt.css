@@ -33,3 +33,23 @@
     .navbar li {
         display: inline-block;
     }
+    h4 {
+        color:#ffffff;
+        text-align: center;
+    }
+    i {
+        color: #cccccc;
+        text-align-last: center;
+        font-style: italic;
+    }
+    a {
+        color: #406cfc;
+        text-align: center;
+        font-size: 20px;
+        text-decoration: none;
+    }
+    .kontakt {
+        margin-top: 50px;
+        text-align: center;
+        
+    }
